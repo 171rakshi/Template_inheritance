@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/bootstrap.min.css' %}">
+    {% block title %}
+    <title>Document</title>
+    <h1 class=" btn btn-primary">hiiii</h1>
+    {% endblock %}
+</head>
+<body>
+    {% block body_block %}
+    <h1 class="text-danger bg-dark">This is first line in parent</h1>
+    {% endblock %}
+    <h1 class="text-warning bg-dark">this is second line in parent</h1>
+</body>
+</html>
